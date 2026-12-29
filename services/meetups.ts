@@ -6,6 +6,8 @@ import type {
 } from "@/types/meetup";
 
 // Запити йдуть із сервера Next.js на адресу з process.env.API_URL (.env.local).
+// Кожен передає токен: headers: { Authorization: `Bearer ${process.env.API_TOKEN}` }.
+// За ним бекенд знає, які мітапи ваші.
 // Тип тіла помилки: { message?: string }
 
 // Задача 1. getMeetups(query: MeetupsQuery): Promise<MeetupsResponse> — GET /meetups

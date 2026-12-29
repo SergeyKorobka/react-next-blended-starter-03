@@ -17,8 +17,10 @@ npm install
 ```
 
 2. Скопіюй `.env.example` у `.env.local`.
-3. Термінал 1 — локальний бекенд: `npm run server` (http://localhost:3001). Під час кожного запуску дані скидаються до `server/db.seed.json`.
-4. Термінал 2 — застосунок: `npm run dev`.
+3. Отримай токен: відкрий https://meetly-api.goit.study/docs, виконай `POST /tokens` зі своїм email і впиши токен з відповіді в `API_TOKEN`.
+4. `npm run dev`.
+
+Бекенд — [Meetly API](https://meetly-api.goit.study/docs): маршрути, поля й помилки описано у Swagger.
 
 Застосунок відкривається за адресою http://localhost:3000.
 
@@ -36,6 +38,6 @@ git switch -c task-1
 
 ## Що вже є в шаблоні
 
-Next.js-проєкт із перенесеними з занять 01–02 компонентами (`MeetupCard`, `MeetupList`, `MeetupDetails`, `MeetupForm`, `MessagePanel`), схема форми `schemas/meetups.ts`, локальний сервер, заготовки сервісів, дії й розмітка `SearchBox`, `CategoryFilter`, `Pagination`, `DeleteButton`.
+Next.js-проєкт із перенесеними з занять 01–02 компонентами (`MeetupCard`, `MeetupList`, `MeetupDetails`, `MeetupForm`, `MessagePanel`), схема форми `schemas/meetups.ts`, заготовки сервісів, дії й розмітка `SearchBox`, `CategoryFilter`, `Pagination`, `DeleteButton`.
 
 Місця для коду позначено коментарями «Задача N». Перед кожним PR: `npm run lint` і `npm run build` без помилок.

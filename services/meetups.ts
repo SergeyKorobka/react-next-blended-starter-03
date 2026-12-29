@@ -10,9 +10,9 @@ import type {
 // За ним бекенд знає, які мітапи ваші.
 // Тип тіла помилки: { message?: string }
 
-// Задача 1. getMeetups(query: MeetupsQuery): Promise<MeetupsResponse> — GET /meetups
-//   Задача 3: додайте параметри search і category, задача 4 — page
-//   (лише ті, що задані, через URLSearchParams).
+// Задача 1. getMeetups(): Promise<MeetupsResponse> — GET /meetups
+//   Задача 3: додайте параметр query: MeetupsQuery і передайте search і category,
+//   задача 4 — page (лише ті, що задані, через URLSearchParams).
 
 // Задача 2. getMeetupById(id: string): Promise<Meetup | null> — GET /meetups/:id
 //   404 — поверніть null, інша неуспішна відповідь — помилка.

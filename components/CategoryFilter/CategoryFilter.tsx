@@ -1,22 +1,22 @@
 import clsx from "clsx";
+import type { Category } from "@/types/meetup";
 import styles from "./CategoryFilter.module.css";
 
-// Задача 3. Клієнтський компонент: пропс categories, активна категорія — параметр category
-// в адресі (nuqs, опції shallow: false і history: "push"). «Усі» прибирає параметр.
-// Вибір категорії скидає page.
-export function CategoryFilter() {
+type CategoryFilterProps = {
+  categories: Category[];
+};
+
+export function CategoryFilter({ categories }: CategoryFilterProps) {
   return (
-    <div className={styles.filter} role="group" aria-label="Категорії">
-      <button
-        type="button"
-        className={clsx(styles.chip, styles.active)}
-        aria-pressed={true}
-      >
+    <div className={styles.filter}>
+      <button type="button" className={clsx(styles.chip, styles.active)}>
         Усі
       </button>
-      <button type="button" className={styles.chip} aria-pressed={false}>
-        Frontend
-      </button>
+      {categories.map((category) => (
+        <button key={category.id} type="button" className={styles.chip}>
+          {category.name}
+        </button>
+      ))}
     </div>
   );
 }

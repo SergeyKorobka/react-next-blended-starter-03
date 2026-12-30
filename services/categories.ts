@@ -1,6 +1,16 @@
+import { cacheLife } from "next/cache";
 import type { Category } from "@/types/meetup";
 
-// Задача 3. getCategories(): Promise<Category[]> — GET /categories.
-// Категорії змінюються рідко: закешуйте функцію ("use cache" + cacheLife("hours")).
+export async function getCategories(): Promise<Category[]> {
+  "use cache";
+  cacheLife("hours");
 
-export type { Category };
+  const res = await fetch(`${process.env.API_URL}/categories`);
+
+  if (!res.ok) {
+    throw new Error("Failed to load categories");
+  }
+
+  const categories: Category[] = await res.json();
+  return categories;
+}

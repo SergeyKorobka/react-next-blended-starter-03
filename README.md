@@ -38,6 +38,8 @@ git switch -c task-1
 
 ## Що вже є в шаблоні
 
-Next.js-проєкт із перенесеними з занять 01–02 компонентами (`MeetupCard`, `MeetupList`, `MeetupDetails`, `MeetupForm`, `MessagePanel`), схема форми `schemas/meetups.ts`, заготовки сервісів, дії й розмітка `SearchBox`, `CategoryFilter`, `Pagination`, `DeleteButton`.
+Next.js-проєкт із компонентами, перенесеними з занять 01–02 (`MeetupCard`, `MeetupList`, `MeetupDetails`, `MeetupForm`), схема форми `schemas/meetups.ts`, хедер, сторінки помилок і запит категорій `services/categories.ts` — зразок для ваших запитів.
 
-Місця для коду позначено коментарями «Задача N». Перед кожним PR: `npm run lint` і `npm run build` без помилок.
+`NavLink`, `SearchBox`, `CategoryFilter`, `Pagination` і `DeleteButton` мають розмітку й стилі, а логіку додаєте ви.
+
+Перед кожним PR: `npm run lint` і `npm run build` без помилок.
